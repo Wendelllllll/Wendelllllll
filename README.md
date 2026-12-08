@@ -12,9 +12,9 @@ Curious who's behind the commits? I made a little corner of the internet that fe
 
 I'm an **Account Executive at SeqForge**, working with sequencing customers and building tools around the workflows I see every day. I joined through Retrogen, which SeqForge acquired in April 2026.
 
-Right now, I'm developing an ordering platform with Next.js, TypeScript, and PostgreSQL, covering sample submission, order tracking, and result delivery. It's running locally while I work toward launch. Lots of small iterations, real customer feedback, and figuring out what makes life easier for the people using it.
+I'm building SeqForge's ordering and laboratory platform with Next.js, TypeScript, and PostgreSQL — from sample submission and order tracking to result delivery. It's now **live on AWS**, and I'm continuing to improve it through real customer feedback and lots of small iterations.
 
-[See what I'm building](https://github.com/Wendelllllll/seqforge-order-system-v2)
+[Explore the project showcase](https://github.com/Wendelllllll/seqforge-showcase) · [Visit the live website](https://seqforge.com)
 
 ## Previous projects
 
